@@ -1,4 +1,25 @@
-[[_TOC_]]
+# Contents
+- [Introduction](#Introduction)
+- [Dictionary](#Dictionary)
+    - [Solution](#Solution)
+    - [CDS (Common Data Service)](#CDS-(Common-Data-Service))
+    - [CDM (Common Data Model)](#CDM-(Common-Data-Model))
+    - [Dynamics 365](#Dynamics-365)
+    - [Azure](#Azure)
+    - [ALM (SLM)](#ALM-(SLM))
+    - [ISV](#ISV)
+- [Solution Framework](#Solution-Framework)
+    - [Unmanaged Solutions](#Unmanaged-Solutions)
+    - [Managed Solutions](#Managed-Solutions)
+    - [Solution Layering](#Solution-Layering)
+        - [System Solution](#System-Solution)
+        - [Unmanaged Customizations (Default Solution, "Active Layer")](#Unmanaged-Customizations-(Default-Solution%2C-"Active-Layer"))
+        - [Application Behavior](#Application-Behavior)
+        - [Conflict Resolution](#Conflict-Resolution)
+            - [Merge](#Merge)
+            - [Top Wins](#Top-Wins)
+- [Summary](#Summary)
+- [Additional Resources](#Additional-Resources)
 
 # Introduction
 Hi, I'm your fellow neighbor CDS Engineer's Guide and I'll help you to overcome any obstacles on the way. Be sure to start with this page where you can find the main concepts of solution driven development (declarative programming) on the Power Platform.
@@ -70,7 +91,7 @@ Here comes conflict resolution at hand with its two strategies **merge** and **t
 #### Merge
 User interface components (command bar, ribbons, forms, and site map) are merged. This means that the solution components are re-calculated from the lowest level to the highest so that the organization’s unmanaged customizations are the last to be applied.
 
-#### Top wins
+#### Top Wins
 For all other solution components any conflict is calculated in favor of the customization that is applied last. For managed solutions this usually means that the last solution installed is applied. However, there is a special case when an update to a managed solution is installed (imported) - option to maintain customizations. 
 [[images/engineers-guide-to-cds_import-dialog.png|alt=import-dialog]]
 
